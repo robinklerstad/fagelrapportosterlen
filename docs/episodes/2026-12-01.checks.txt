@@ -1,0 +1,5 @@
+Manuskontroll 2026-12-01 – LOGGLÄGE, inget blockeras
+========================================================
+
+- PÅHITTAT TAL: 'tredje' finns inte i punktlistan
+- OKÄND ART: 'händer' står inte i dygnets artlista
