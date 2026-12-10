@@ -1,0 +1,8 @@
+Manuskontroll 2026-12-10 – LOGGLÄGE, inget blockeras
+========================================================
+
+- PÅHITTAT TAL: 'två' finns inte i punktlistan
+- PÅHITTAT TAL: 'två' finns inte i punktlistan
+- HUVUDSAKSOMDÖME: 'Och det har den gjort varje dag de senaste tjugonio dygnen i rad, så det är inte ingenting.'
+- OMDÖME (svag träff): 'stack ut'
+- OMDÖME (svag träff): 'inte ingenting'
