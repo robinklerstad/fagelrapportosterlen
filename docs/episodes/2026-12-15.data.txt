@@ -1,0 +1,9 @@
+Hämtat 2026-12-15 – fönster: senaste dygnet (24 timmar)
+Station: Ö24 Simrishamn
+Artrikedom: 4
+
+Arter i datan (namn + aktivitet):
+  - grågås  [Anser anser]  (ofta hord)
+  - tofsvipa  [Vanellus vanellus]  (ofta hord)
+  - sothöna  [Fulica atra]  (ofta hord)
+  - storspov  [Numenius arquata]  (ofta hord)

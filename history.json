@@ -17852,6 +17852,28 @@
       "date": "2026-12-14",
       "species_count": 0,
       "top": []
+    },
+    {
+      "date": "2026-12-15",
+      "species_count": 4,
+      "top": [
+        {
+          "sci": "Anser anser",
+          "name": "grågås"
+        },
+        {
+          "sci": "Vanellus vanellus",
+          "name": "tofsvipa"
+        },
+        {
+          "sci": "Fulica atra",
+          "name": "sothöna"
+        },
+        {
+          "sci": "Numenius arquata",
+          "name": "storspov"
+        }
+      ]
     }
   ]
 }
