@@ -1,0 +1,24 @@
+Hämtat 2026-12-16 – fönster: senaste dygnet (24 timmar)
+Station: Ö24 Simrishamn
+Artrikedom: 19
+
+Arter i datan (namn + aktivitet):
+  - kaja  [Corvus monedula]  (ofta hord)
+  - råka  [Corvus frugilegus]  (hordes en del)
+  - gärdsmyg  [Troglodytes troglodytes]  (enstaka)
+  - blåmes  [Cyanistes caeruleus]  (enstaka)
+  - gråtrut  [Larus argentatus]  (enstaka)
+  - talgoxe  [Parus major]  (enstaka)
+  - kråka  [Corvus cornix]  (enstaka)
+  - storspov  [Numenius arquata]  (enstaka)
+  - gråsparv  [Passer domesticus]  (enstaka)
+  - gråhäger  [Ardea cinerea]  (enstaka)
+  - gräsand  [Anas platyrhynchos]  (enstaka)
+  - skata  [Pica pica]  (enstaka)
+  - entita  [Poecile palustris]  (enstaka)
+  - grågås  [Anser anser]  (enstaka)
+  - större hackspett  [Dendrocopos major]  (enstaka)
+  - grönsiska  [Spinus spinus]  (enstaka)
+  - bläsgås  [Anser albifrons]  (enstaka)
+  - medelhavstrut  [Larus michahellis]  (enstaka)
+  - sjöorre  [Melanitta nigra]  (enstaka)
